@@ -1,5 +1,13 @@
 # API links
 - https://developer.lufthansa.com/docs/read/holm_hackathon_2016/HOLM_Hackathon_Documentation
+- http://data.deutschebahn.com/apis/
+
+- http://www.ns.nl/reisinformatie/ns-api
+- https://data.sncf.com/api/fr/documentation
+
+# Open Data
+- http://www.offenedaten.frankfurt.de
+- https://overpass-turbo.eu
 
 # Frameworks
 - http://framework7.io/
