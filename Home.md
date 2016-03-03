@@ -18,5 +18,6 @@
 - http://ionicframework.com/
 - http://foundation.zurb.com/
 
-# UI Frameworks
+## Other
 - https://www.polymer-project.org/1.0/
+- http://ngcordova.com/
