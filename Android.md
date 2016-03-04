@@ -1,0 +1,2 @@
+- https://developer.chrome.com/devtools/docs/remote-debugging
+- http://developer.android.com/tools/publishing/app-signing.html
